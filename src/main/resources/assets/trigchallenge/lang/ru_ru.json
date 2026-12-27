@@ -1,0 +1,11 @@
+{
+  "death.attack.trigonometry": "%1$s был убит тригонометрией",
+  "death.attack.trigonometry.player": "%1$s был убит тригонометрией во время боя с %2$s",
+  "screen.trigchallenge.title": "Тригонометрический тест",
+  "screen.trigchallenge.config.title": "Настройки Trigonometry Challenge",
+  "screen.trigchallenge.config.personal_toggle": "Челлендж для меня",
+  "screen.trigchallenge.config.save": "Сохранить",
+  "command.trigchallenge.toggled_on": "Тригонометрия включена для %s",
+  "command.trigchallenge.toggled_off": "Тригонометрия выключена для %s",
+  "command.trigchallenge.reloaded": "Конфиг Trigonometry Challenge перезагружен"
+}

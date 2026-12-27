@@ -1,0 +1,11 @@
+{
+  "death.attack.trigonometry": "%1$s was killed by trigonometry",
+  "death.attack.trigonometry.player": "%1$s was killed by trigonometry whilst fighting %2$s",
+  "screen.trigchallenge.title": "Trigonometry Challenge",
+  "screen.trigchallenge.config.title": "Trigonometry Challenge Config",
+  "screen.trigchallenge.config.personal_toggle": "Challenge for me",
+  "screen.trigchallenge.config.save": "Save",
+  "command.trigchallenge.toggled_on": "Trigonometry enabled for %s",
+  "command.trigchallenge.toggled_off": "Trigonometry disabled for %s",
+  "command.trigchallenge.reloaded": "Trigonometry Challenge config reloaded"
+}
